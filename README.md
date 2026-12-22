@@ -22,6 +22,18 @@ The script finds the Steam CS:GO folder, then asks whether to do a full install,
 
 Then launch the game from Steam.
 
+## Compatibility
+
+| Platform | |
+| --- | --- |
+| Windows 10 or newer | ✅ |
+| Arch-based, including CachyOS | ✅ |
+| Ubuntu / Debian | ✅ |
+| Fedora | ✅ |
+| NixOS | ✅ |
+| Other Linux (maybe, not tested) | 🟧 |
+| macOS | ❌ |
+
 ## Building
 Requirements:
 - .NET 8 SDK
