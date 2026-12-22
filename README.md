@@ -18,7 +18,7 @@ chmod +x install-linux.sh
 ./install-linux.sh
 ```
 
-The script finds the Steam CS:GO folder, then asks whether to do a full install, update, or uninstall. Override the folder with `--path`.
+The script finds the Steam CS:GO folder. Override the folder with `--path`.
 
 Then launch the game from Steam.
 
