@@ -1,12 +1,26 @@
 # Global Retake Installer
 
-Lightweight Windows installer for Global Retake Client.
+Lightweight installer for Global Retake Client.
 
-## Usage
+## Windows
 - Download the latest release from the [releases page](https://github.com/GlobalRetake/Installer/releases/latest)
 - Run the tool
 - Select your game's installation directory and click install
 - Launch the game from Steam.
+
+## Linux
+Needs `bash`, `curl`, `unzip`, and `python3`.
+
+```
+git clone https://github.com/ThatOneRicsi/Installer.git
+cd Installer
+chmod +x install-linux.sh
+./install-linux.sh
+```
+
+The script finds the Steam CS:GO folder, then asks whether to do a full install, update, or uninstall. Override the folder with `--path`.
+
+Then launch the game from Steam.
 
 ## Building
 Requirements:
